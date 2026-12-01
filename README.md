@@ -1,37 +1,55 @@
-# AltVigil
+# AltVigil: Roblox multi instance for Windows
 
-A Windows app to record and play back keyboard and mouse macros with precise timing, built with Roblox in mind. A single `.exe` file, no installer (about 1.3 MB: it includes the Microsoft WebView2 files used to sign in to Roblox accounts).
+Run more than one Roblox account in one panel. If one gets disconnected, AltVigil presses **Reconnect** for you. The free version runs 2 accounts at a time.
 
-**[⬇ Download AltVigil.exe](https://github.com/iTsJotaxx/MacroPreciso/releases/latest/download/AltVigil.exe)** · Windows 10/11, 64-bit · [Official website](https://jotabuilds.pages.dev)
+AltVigil was called MacroPreciso until version 1.3. One `.exe`, no installer, about 1.5 MB, for Windows 10 and 11 (64-bit).
 
-## Features
+**[Download the latest version](https://github.com/iTsJotaxx/MacroPreciso/releases/latest)** (`AltVigil.exe`) · [Website](https://jotabuilds.pages.dev/gh) · [Discord](https://discord.gg/mVfmSYr8nq)
 
-- **Record and play back** keyboard and mouse macros with exact timings.
-- **Roblox camera macros**: measures the camera and restores it before each loop.
-- **Saved macros** with their own hotkey, so you can trigger them from anywhere.
-- **Autoclicker** and **Detector**.
-- Opens `.mcp` recordings and TinyTask `.rec` files, and can create an `.exe` with a macro built in.
-- **Multi Roblox panel**: open several Roblox accounts at once, each in its own cell of a grid inside AltVigil (also on a second monitor), with full screen for one account, reconnect and a double-click disconnect button per account.
-- **A different game per account**: each account can join its own game, chosen from a list or by browsing the Roblox website inside the app.
-- **Performance mode** for many accounts: caps the FPS of the accounts in the background (adjustable in Settings), lowers Roblox graphics while accounts open, and frees memory of background accounts.
-- Languages: Spanish, English and French.
+## Free
 
-## How to use it
+- **Multi Instance:** 2 accounts at a time, each in its own cell of one panel, with full screen for either one.
+- **A game per account:** each account can join its own game.
+- **Auto reconnect:** presses Reconnect when Roblox shows it after a disconnection.
+- **Macro:** record, edit and play back mouse and keyboard, with hotkeys.
+- **Autoclicker:** clicks at the pace you set.
+- **Languages:** English, Spanish and French.
 
-1. Download `AltVigil.exe` from the **Releases** section of this repository.
-2. Run it. No installation or administrator rights needed.
-3. Record a macro, save it and give it a hotkey.
+## Pro
+
+Pro ($14.99 once, or a 30-day pass for $3.99) adds these. You can try it free for 3 days inside the app, with no card.
+
+- No account limit set by AltVigil (your PC decides how many run well).
+- Reopens an account that can't get back with Reconnect.
+- **Detector:** finds a colour on screen and walks your character to it (Move), or clicks on it (Click).
+- Performance mode for background accounts.
+- Discord alerts.
+- Roblox camera restore in macros.
+
+## How to start
+
+1. Download `AltVigil.exe` from [Releases](https://github.com/iTsJotaxx/MacroPreciso/releases/latest) and run it.
+2. Open Multi Instance and sign in to each account on Roblox's own login page. Your password goes to Roblox, and the sign-in stays on your PC.
+3. Pick a game and open your accounts.
+
+## What it doesn't do
+
+AltVigil runs the normal Roblox app. It doesn't inject anything into Roblox or read its memory.
 
 ## About the Windows warning
 
-The first time you run it you may see **"Windows protected your PC"** (SmartScreen) or an antivirus warning. This happens with most small unsigned programs, and more so with ones that simulate keyboard and mouse input, which is exactly what a macro tool does.
+AltVigil isn't code-signed yet, so Windows may say "Windows protected your PC" or "Unknown publisher" the first time.
 
-To check that you have the original file:
-
-- Compare its **SHA-256** hash with the one in the notes of each Release. In PowerShell: `Get-FileHash .\AltVigil.exe -Algorithm SHA256`
+- Compare the file's SHA-256 with the one in the release notes. In PowerShell: `Get-FileHash .\AltVigil.exe -Algorithm SHA256`
 - Upload it yourself to [virustotal.com](https://www.virustotal.com) and check the result.
-- If you trust it, click **More info → Run anyway**.
+- If you trust it, click **More info**, then **Run anyway**.
+
+## Help test it
+
+I'm one developer looking for people who play with several accounts. If something breaks or is missing, tell me on [Discord](https://discord.gg/mVfmSYr8nq).
 
 ## Disclaimer
 
 Use at your own risk. Check the rules of the game you use it in: some games do not allow automating actions.
+
+Independent app, not affiliated with or endorsed by Roblox Corporation.
