@@ -4,7 +4,9 @@ Run more than one Roblox account in one panel. If one gets disconnected, AltVigi
 
 AltVigil was called MacroPreciso until version 1.3. One `.exe`, no installer, about 1.5 MB, for Windows 10 and 11 (64-bit).
 
-**[Download the latest version](https://github.com/iTsJotaxx/MacroPreciso/releases/latest)** (`AltVigil.exe`) · [Website](https://jotabuilds.pages.dev/gh) · [Discord](https://discord.gg/mVfmSYr8nq)
+**[Download the latest version](https://jotabuilds.com/download/altvigil)** (`AltVigil.exe`) · [Website](https://jotabuilds.com/gh) · [Discord](https://discord.gg/mVfmSYr8nq)
+
+> **Downloads have moved.** From version 1.4.4, AltVigil is downloaded and updated from [jotabuilds.com](https://jotabuilds.com/gh), not from GitHub. The old releases here stay as they are and won't get new versions.
 
 ## Free
 
@@ -28,7 +30,7 @@ Pro ($14.99 once, or a 30-day pass for $3.99) adds these. You can try it free fo
 
 ## How to start
 
-1. Download `AltVigil.exe` from [Releases](https://github.com/iTsJotaxx/MacroPreciso/releases/latest) and run it.
+1. Download `AltVigil.exe` from [jotabuilds.com](https://jotabuilds.com/download/altvigil) and run it.
 2. Open Multi Instance and sign in to each account on Roblox's own login page. Your password goes to Roblox, and the sign-in stays on your PC.
 3. Pick a game and open your accounts.
 
